@@ -1,0 +1,20 @@
+.idea/
+venv/
+__pycache__/
+.env
+.env.*
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+
+# Logs
+logs/
+*.log
+# Local editor/assistant settings
+.claude/
